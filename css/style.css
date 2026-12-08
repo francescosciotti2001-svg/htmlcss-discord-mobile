@@ -113,7 +113,8 @@ h2 {
 .card-icon {
     position: absolute;
     top: -50px;
-    left: 60px;
+    left: 50%;
     width: 90px;
+    transform: translate(-50%);
 
 }
