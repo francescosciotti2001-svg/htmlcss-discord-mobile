@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: black;
+    font-family: 'DM sans', sans-serif;
+    color: white;
+
+}
+
+.container {
+    width: 512px;
+    background-color: #191d7b;
+    margin: 0 auto;
+}
+
+header img {
+    width: 100%;
+    display: block;
+
+
+
+}
+
+.intro {
+    text-align: center;
+    padding: 90px 60px 40px;
+
+}
+
+h1,
+h2 {
+    font-family: 'Sigmar', Sans serif;
+    text-transform: uppercase;
+    font-size: 32px;
+    line: height 1.1
+}
+
+.intro p {
+    font-size: 16px;
+    line-height: 1.3;
+    margin: 16px 0 24px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+
+}
+
+.btn {
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 18px;
+    text-decoration: none;
+
+}
+
+.btn-white {
+    background-color: white;
+    color: black;
+
+
+}
+
+.btn-blue {
+    background-color: #5865f2;
+    color: white;
+}
